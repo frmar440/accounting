@@ -1,0 +1,72 @@
+transaction;type;comments;reference
+TR-11920380;ERREUR factuelle;Indemnité de vacances de 783.00 $ excédant le solde accumulé (solde après versement -1466.56 $), sem. 5;P6 Vacances
+TR-11920368;ERREUR factuelle;Indemnité de vacances de 783.00 $ excédant le solde accumulé (solde après versement -683.56 $), sem. 4;P6 Vacances
+TR-11920450;ERREUR factuelle;Retrait de 11.00 h rendant la banque de temps négative (-9.43 h), sem. 10;P10 Banque de temps
+TR-11920657;ERREUR factuelle;3 pointages superposés le 2025-06-25 : 21.00 h payées vs 7.00 h distinctes, 14.00 h payées en double | Commission de 230.98 $ pour 21.00 h admissibles = 11.00 $/h, soit 3.5x la médiane hebdomadaire (3.18 $/h), excédent d'environ 164 $. À rapprocher des ventes;P11 Commissions atypiques, P4 Chevauchement
+TR-11920939;ERREUR factuelle;Paie versée en sem. 48 après la date de fin d'emploi (2025-06-30), brut 154.66 $;P5 Statut emploi
+TR-11920741;ERREUR factuelle;5.00 h enregistrées après la fermeture et créditées en banque de temps (+5.00 h), sem. 33;P3 Heures
+TR-11920345;ERREUR factuelle;Heures non payées : 8.00 h admissibles à l'horodateur vs 0.00 h payées (sem. 2);P3 Heures
+TR-11920671;ERREUR factuelle;Retrait de 8.00 h rendant la banque de temps négative (-8.00 h), sem. 27;P10 Banque de temps
+TR-11920767;ERREUR factuelle;Paie versée en sem. 35 après la date de fin d'emploi (2025-06-30), brut 122.37 $;P5 Statut emploi
+TR-11920737;ERREUR factuelle;Heures non payées : 7.17 h admissibles à l'horodateur vs 0.00 h payées (sem. 32);P3 Heures
+TR-11920884;ERREUR factuelle;Paie versée en sem. 44 après la date de fin d'emploi (2025-06-30), brut 121.57 $;P5 Statut emploi
+TR-11920488;ERREUR factuelle;Heures non payées : 7.05 h admissibles à l'horodateur vs 0.00 h payées (sem. 13);P3 Heures
+TR-11920573;ERREUR factuelle;Retrait de 4.00 h rendant la banque de temps négative (-3.77 h), sem. 20;P10 Banque de temps
+TR-11920811;ERREUR factuelle;Heures non payées : 5.02 h admissibles à l'horodateur vs 0.00 h payées (sem. 38);P3 Heures
+TR-11920838;ERREUR factuelle;5.00 h enregistrées après la fermeture et créditées en banque de temps (+5.00 h), sem. 40;P3 Heures
+TR-11920387;ERREUR factuelle;Retrait de 10.00 h rendant la banque de temps négative (-2.85 h), sem. 5;P10 Banque de temps
+TR-11920583;ERREUR factuelle;Salaire régulier de 1000.00 $ vs 923.08 $ attendu (taux de 1153.85 $ en vigueur au 2025-05-25, sem. 21);P7 Taux
+TR-11920455;ERREUR factuelle;2.00 h enregistrées après la fermeture et créditées en banque de temps (+6.00 h), sem. 11;P3 Heures
+TR-11920652;ERREUR factuelle;Employé étudiant utilisant la banque de temps (+3.00 h, sem. 26), statut non admissible;P10 Banque de temps
+TR-11920809;ERREUR factuelle;Employé étudiant utilisant la banque de temps (-3.00 h, sem. 38), statut non admissible;P10 Banque de temps
+TR-11920404;ERREUR factuelle;Heures surpayées : 28.00 h payées vs 26.45 h admissibles à l'horodateur (sem. 7);P3 Heures
+TR-11920972;ERREUR factuelle;Employé étudiant utilisant la banque de temps (+2.75 h, sem. 50), statut non admissible;P10 Banque de temps
+TR-11920370;ERREUR factuelle;Heures surpayées : 18.00 h payées vs 16.00 h admissibles à l'horodateur (sem. 4);P3 Heures
+TR-11920446;ERREUR factuelle;Employé étudiant utilisant la banque de temps (+2.00 h, sem. 10), statut non admissible;P10 Banque de temps
+TR-11920535;ERREUR factuelle;Employé étudiant utilisant la banque de temps (-2.00 h, sem. 17), statut non admissible;P10 Banque de temps
+TR-11920917;ERREUR factuelle;Heures surpayées : 27.00 h payées vs 26.00 h admissibles à l'horodateur (sem. 46);P3 Heures
+TR-11920932;ERREUR factuelle;1.00 h enregistrées après la fermeture et créditées en banque de temps (+1.00 h), sem. 47;P3 Heures
+TR-11920439;ERREUR factuelle;Commission de 24.28 $ versée à un(e) caissier(ère) (Marie-Ève Lavoie, sem. 9), poste non admissible;P1 Commissions
+TR-11920350;ERREUR factuelle;Commission de 24.08 $ versée à un(e) caissier(ère) (Judith Parent, sem. 2), poste non admissible;P1 Commissions
+TR-11920336;ERREUR factuelle;Commission de 22.73 $ versée à un(e) caissier(ère) (Marie-Ève Lavoie, sem. 1), poste non admissible;P1 Commissions
+TR-11920821;ERREUR factuelle;Employé étudiant utilisant la banque de temps (+1.25 h, sem. 39), statut non admissible;P10 Banque de temps
+TR-11920885;ERREUR factuelle;Employé étudiant utilisant la banque de temps (-1.25 h, sem. 44), statut non admissible;P10 Banque de temps
+TR-11920400;ERREUR factuelle;Commission de 22.04 $ versée à un(e) caissier(ère) (Marie-Ève Lavoie, sem. 6), poste non admissible;P1 Commissions
+TR-11920724;ERREUR factuelle;Commission de 21.94 $ versée à un(e) caissier(ère) (Judith Parent, sem. 31), poste non admissible;P1 Commissions
+TR-11920829;ERREUR factuelle;Commission de 19.41 $ versée à un(e) caissier(ère) (Sabrina Blais, sem. 39), poste non admissible;P1 Commissions
+TR-11920983;ERREUR factuelle;AE prélevée après l'atteinte du maximum annuel assurable (65 700 $) : 18.40 $ vs 0.00 $ attendu, sem. 51;P9 Déductions
+TR-11920906;ERREUR factuelle;Commission de 14.92 $ versée à un(e) caissier(ère) (Sabrina Blais, sem. 45), poste non admissible;P1 Commissions
+TR-11921014;ERREUR factuelle;Commission de 12.18 $ versée à un(e) caissier(ère) (Sabrina Blais, sem. 52), poste non admissible;P1 Commissions
+TR-11921002;ERREUR factuelle;Paie versée en sem. 52 après la date de fin d'emploi (2025-06-30), brut 7.73 $;P5 Statut emploi
+TR-11920789;ERREUR factuelle;Indemnité de jour férié de 150.25 $ vs 156.75 $ attendue (1/20 des 4 semaines précédentes), sem. 36;P8 Jours fériés
+TR-11920781;ERREUR factuelle;Paie versée en sem. 36 après la date de fin d'emploi (2025-06-30), brut 6.12 $;P5 Statut emploi
+TR-11920561;ERREUR factuelle;Salaire régulier de 136.00 $ vs 142.00 $ attendu (taux de 17.75 $ en vigueur au 2025-05-11, sem. 19);P7 Taux
+TR-11920615;ERREUR factuelle;Salaire régulier de 146.00 $ vs 152.00 $ attendu (taux de 19.00 $ en vigueur au 2025-06-08, sem. 23);P7 Taux
+TR-11920656;ERREUR factuelle;Salaire régulier de 142.00 $ vs 136.00 $ attendu (taux de 17.00 $ en vigueur au 2025-06-29, sem. 26);P7 Taux
+TR-11920968;ERREUR factuelle;AE prélevée sur la portion excédant le maximum annuel assurable (65 700 $) : 18.94 $ vs 13.82 $ attendu, sem. 50;P9 Déductions
+TR-11920844;ERREUR factuelle;Exemption de base RRQ (3 500 $/an) non déduite : 54.51 $ vs 50.20 $ attendu, sem. 41;P9 Déductions
+TR-11920890;ERREUR factuelle;Exemption de base RRQ (3 500 $/an) non déduite : 38.41 $ vs 34.10 $ attendu, sem. 44;P9 Déductions
+TR-11920893;ERREUR factuelle;Exemption de base RRQ (3 500 $/an) non déduite : 13.40 $ vs 9.09 $ attendu, sem. 44;P9 Déductions
+TR-11920943;ERREUR factuelle;Exemption de base RRQ (3 500 $/an) non déduite : 7.93 $ vs 3.62 $ attendu, sem. 48;P9 Déductions
+TR-11920622;ERREUR factuelle;Exemption de base RRQ (3 500 $/an) non déduite : 88.37 $ vs 84.07 $ attendu, sem. 24;P9 Déductions
+TR-11920907;ERREUR factuelle;AE prélevée au taux de 1,00 % au lieu de 1,31 % : 13.73 $ vs 17.99 $ attendu, sem. 46;P9 Déductions
+TR-11920518;ERREUR factuelle;AE prélevée au taux de 1,00 % au lieu de 1,31 % : 12.82 $ vs 16.79 $ attendu, sem. 16;P9 Déductions
+TR-11920984;ERREUR factuelle;AE prélevée au taux de 1,00 % au lieu de 1,31 % : 11.64 $ vs 15.25 $ attendu, sem. 51;P9 Déductions
+TR-11921008;ERREUR factuelle;Indemnité de jour férié de 30.08 $ vs 33.08 $ attendue (1/20 des 4 semaines précédentes), sem. 52;P8 Jours fériés
+TR-11920955;ERREUR factuelle;AE prélevée au taux de 1,00 % au lieu de 1,31 % : 9.64 $ vs 12.63 $ attendu, sem. 49;P9 Déductions
+TR-11920529;ERREUR factuelle;Indemnité de jour férié de 19.64 $ vs 17.64 $ attendue (1/20 des 4 semaines précédentes), sem. 16;P8 Jours fériés
+TR-11920585;ERREUR factuelle;Indemnité de jour férié de 171.33 $ vs 172.46 $ attendue (1/20 des 4 semaines précédentes), sem. 21;P8 Jours fériés
+TR-11920329;Transaction à enquêter;Commission de 262.37 $ pour 19.17 h admissibles = 13.69 $/h, soit 4.7x la médiane hebdomadaire (2.89 $/h), excédent d'environ 207 $. À rapprocher des ventes;P11 Commissions atypiques
+TR-11920447;Transaction à enquêter;Commission de 62.30 $ pour 8.00 h admissibles = 7.79 $/h, soit 2.7x la médiane hebdomadaire (2.88 $/h), excédent d'environ 39 $. À rapprocher des ventes;P11 Commissions atypiques
+TR-11920482;Transaction à enquêter;Commission de 220.68 $ pour 24.57 h admissibles = 8.98 $/h, soit 3.0x la médiane hebdomadaire (3.03 $/h), excédent d'environ 146 $. À rapprocher des ventes;P11 Commissions atypiques
+TR-11920514;Transaction à enquêter;Commission de 60.05 $ pour 8.00 h admissibles = 7.51 $/h, soit 2.7x la médiane hebdomadaire (2.83 $/h), excédent d'environ 37 $. À rapprocher des ventes;P11 Commissions atypiques
+TR-11920564;Transaction à enquêter;Commission de 128.24 $ pour 8.00 h admissibles = 16.03 $/h, soit 4.8x la médiane hebdomadaire (3.32 $/h), excédent d'environ 102 $. À rapprocher des ventes;P11 Commissions atypiques
+TR-11920575;Transaction à enquêter;Commission de 140.05 $ pour 4.00 h admissibles = 35.01 $/h, soit 10.5x la médiane hebdomadaire (3.34 $/h), excédent d'environ 127 $. À rapprocher des ventes;P11 Commissions atypiques
+TR-11920688;Transaction à enquêter;Gérant en congé (0 h travaillée, sem. 29) : plein salaire hebdomadaire versé en salaire régulier sans puiser dans la banque de vacances, alors que le congé de l'aide-gérante a été payé à même sa banque (TR-11920662, TR-11920676). Traitement à confirmer;P6 Vacances
+TR-11920692;Transaction à enquêter;Commission de 114.67 $ pour 8.00 h admissibles = 14.33 $/h, soit 4.8x la médiane hebdomadaire (2.96 $/h), excédent d'environ 91 $. À rapprocher des ventes;P11 Commissions atypiques
+TR-11920722;Transaction à enquêter;Commission de 284.08 $ pour 27.12 h admissibles = 10.48 $/h, soit 3.1x la médiane hebdomadaire (3.34 $/h), excédent d'environ 194 $. À rapprocher des ventes;P11 Commissions atypiques
+TR-11920755;Transaction à enquêter;Commission de 13.24 $ en sem. 34 sans aucun quart à l'horodateur, vente possiblement attribuée à un conseiller absent;P2 Commissions
+TR-11920800;Transaction à enquêter;Commission de 56.25 $ en sem. 37 sans aucun quart à l'horodateur, vente possiblement attribuée à un conseiller absent;P2 Commissions
+TR-11920896;Transaction à enquêter;Commission de 319.79 $ pour 25.32 h admissibles = 12.63 $/h, soit 3.8x la médiane hebdomadaire (3.35 $/h), excédent d'environ 235 $. À rapprocher des ventes;P11 Commissions atypiques
+TR-11920928;Transaction à enquêter;Commission de 12.23 $ en sem. 47 sans aucun quart à l'horodateur, vente possiblement attribuée à un conseiller absent;P2 Commissions
+TR-11920999;Transaction à enquêter;Commission de 474.07 $ pour 36.58 h admissibles = 12.96 $/h, soit 3.6x la médiane hebdomadaire (3.55 $/h), excédent d'environ 344 $. À rapprocher des ventes;P11 Commissions atypiques
