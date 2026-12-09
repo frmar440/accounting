@@ -1,0 +1,72 @@
+transaction;type;comments;reference
+TR-11920380;ERREUR factuelle;Vacation pay 783.00 $ exceeds accrued balance (balance after payment -1466.56 $), week 5;P6 Vacation
+TR-11920368;ERREUR factuelle;Vacation pay 783.00 $ exceeds accrued balance (balance after payment -683.56 $), week 4;P6 Vacation
+TR-11920450;ERREUR factuelle;Withdrawal of 11.00 h leaves the time bank negative (-9.43 h), week 10;P10 Time bank
+TR-11920657;ERREUR factuelle;3 overlapping punches on 2025-06-25: 21.00 h paid vs 7.00 h of distinct time, 14.00 h paid twice | Commission 230.98 $ for 21.00 paid h = 11.00 $/h, 3.5x the week median (3.18 $/h), excess about 164 $. Check against sales;P11 Commission outlier, P4 Overlap
+TR-11920939;ERREUR factuelle;Pay for week 48 after end of employment (2025-06-30), gross 154.66 $;P5 Employment
+TR-11920741;ERREUR factuelle;5.00 h recorded after store hours and credited to the time bank (+5.00 h), week 33;P3 Hours
+TR-11920345;ERREUR factuelle;Unpaid hours: 8.00 h admissible per time clock vs 0.00 h paid (week 2);P3 Hours
+TR-11920671;ERREUR factuelle;Withdrawal of 8.00 h leaves the time bank negative (-8.00 h), week 27;P10 Time bank
+TR-11920767;ERREUR factuelle;Pay for week 35 after end of employment (2025-06-30), gross 122.37 $;P5 Employment
+TR-11920737;ERREUR factuelle;Unpaid hours: 7.17 h admissible per time clock vs 0.00 h paid (week 32);P3 Hours
+TR-11920884;ERREUR factuelle;Pay for week 44 after end of employment (2025-06-30), gross 121.57 $;P5 Employment
+TR-11920488;ERREUR factuelle;Unpaid hours: 7.05 h admissible per time clock vs 0.00 h paid (week 13);P3 Hours
+TR-11920573;ERREUR factuelle;Withdrawal of 4.00 h leaves the time bank negative (-3.77 h), week 20;P10 Time bank
+TR-11920811;ERREUR factuelle;Unpaid hours: 5.02 h admissible per time clock vs 0.00 h paid (week 38);P3 Hours
+TR-11920838;ERREUR factuelle;5.00 h recorded after store hours and credited to the time bank (+5.00 h), week 40;P3 Hours
+TR-11920387;ERREUR factuelle;Withdrawal of 10.00 h leaves the time bank negative (-2.85 h), week 5;P10 Time bank
+TR-11920583;ERREUR factuelle;Regular pay 1000.00 $ vs 923.08 $ expected (rate 1153.85 $ in force at 2025-05-25, week 21);P7 Rates
+TR-11920455;ERREUR factuelle;2.00 h recorded after store hours and credited to the time bank (+6.00 h), week 11;P3 Hours
+TR-11920652;ERREUR factuelle;Student using the time bank (+3.00 h, week 26), students are not eligible;P10 Time bank
+TR-11920809;ERREUR factuelle;Student using the time bank (-3.00 h, week 38), students are not eligible;P10 Time bank
+TR-11920404;ERREUR factuelle;Overpaid hours: 28.00 h paid vs 26.45 h admissible per time clock (week 7);P3 Hours
+TR-11920972;ERREUR factuelle;Student using the time bank (+2.75 h, week 50), students are not eligible;P10 Time bank
+TR-11920370;ERREUR factuelle;Overpaid hours: 18.00 h paid vs 16.00 h admissible per time clock (week 4);P3 Hours
+TR-11920446;ERREUR factuelle;Student using the time bank (+2.00 h, week 10), students are not eligible;P10 Time bank
+TR-11920535;ERREUR factuelle;Student using the time bank (-2.00 h, week 17), students are not eligible;P10 Time bank
+TR-11920917;ERREUR factuelle;Overpaid hours: 27.00 h paid vs 26.00 h admissible per time clock (week 46);P3 Hours
+TR-11920932;ERREUR factuelle;1.00 h recorded after store hours and credited to the time bank (+1.00 h), week 47;P3 Hours
+TR-11920439;ERREUR factuelle;Commission of 24.28 $ paid to a cashier (Marie-Ève Lavoie, week 9), cashiers are not eligible;P1 Commissions
+TR-11920350;ERREUR factuelle;Commission of 24.08 $ paid to a cashier (Judith Parent, week 2), cashiers are not eligible;P1 Commissions
+TR-11920336;ERREUR factuelle;Commission of 22.73 $ paid to a cashier (Marie-Ève Lavoie, week 1), cashiers are not eligible;P1 Commissions
+TR-11920821;ERREUR factuelle;Student using the time bank (+1.25 h, week 39), students are not eligible;P10 Time bank
+TR-11920885;ERREUR factuelle;Student using the time bank (-1.25 h, week 44), students are not eligible;P10 Time bank
+TR-11920400;ERREUR factuelle;Commission of 22.04 $ paid to a cashier (Marie-Ève Lavoie, week 6), cashiers are not eligible;P1 Commissions
+TR-11920724;ERREUR factuelle;Commission of 21.94 $ paid to a cashier (Judith Parent, week 31), cashiers are not eligible;P1 Commissions
+TR-11920829;ERREUR factuelle;Commission of 19.41 $ paid to a cashier (Sabrina Blais, week 39), cashiers are not eligible;P1 Commissions
+TR-11920983;ERREUR factuelle;AE charged after the 65 700 $ annual maximum was reached: 18.40 $ vs 0.00 $ expected, week 51;P9 Deductions
+TR-11920906;ERREUR factuelle;Commission of 14.92 $ paid to a cashier (Sabrina Blais, week 45), cashiers are not eligible;P1 Commissions
+TR-11921014;ERREUR factuelle;Commission of 12.18 $ paid to a cashier (Sabrina Blais, week 52), cashiers are not eligible;P1 Commissions
+TR-11921002;ERREUR factuelle;Pay for week 52 after end of employment (2025-06-30), gross 7.73 $;P5 Employment
+TR-11920789;ERREUR factuelle;Holiday pay 150.25 $ vs 156.75 $ expected (1/20 of prior 4 weeks), week 36;P8 Holiday
+TR-11920781;ERREUR factuelle;Pay for week 36 after end of employment (2025-06-30), gross 6.12 $;P5 Employment
+TR-11920561;ERREUR factuelle;Regular pay 136.00 $ vs 142.00 $ expected (rate 17.75 $ in force at 2025-05-11, week 19);P7 Rates
+TR-11920615;ERREUR factuelle;Regular pay 146.00 $ vs 152.00 $ expected (rate 19.00 $ in force at 2025-06-08, week 23);P7 Rates
+TR-11920656;ERREUR factuelle;Regular pay 142.00 $ vs 136.00 $ expected (rate 17.00 $ in force at 2025-06-29, week 26);P7 Rates
+TR-11920968;ERREUR factuelle;AE charged on earnings above the 65 700 $ annual maximum: 18.94 $ vs 13.82 $ expected, week 50;P9 Deductions
+TR-11920844;ERREUR factuelle;RRQ basic exemption (3 500 $ a year) not deducted: 54.51 $ vs 50.20 $ expected, week 41;P9 Deductions
+TR-11920890;ERREUR factuelle;RRQ basic exemption (3 500 $ a year) not deducted: 38.41 $ vs 34.10 $ expected, week 44;P9 Deductions
+TR-11920893;ERREUR factuelle;RRQ basic exemption (3 500 $ a year) not deducted: 13.40 $ vs 9.09 $ expected, week 44;P9 Deductions
+TR-11920943;ERREUR factuelle;RRQ basic exemption (3 500 $ a year) not deducted: 7.93 $ vs 3.62 $ expected, week 48;P9 Deductions
+TR-11920622;ERREUR factuelle;RRQ basic exemption (3 500 $ a year) not deducted: 88.37 $ vs 84.07 $ expected, week 24;P9 Deductions
+TR-11920907;ERREUR factuelle;AE deducted at 1.00 % instead of 1.31 %: 13.73 $ vs 17.99 $ expected, week 46;P9 Deductions
+TR-11920518;ERREUR factuelle;AE deducted at 1.00 % instead of 1.31 %: 12.82 $ vs 16.79 $ expected, week 16;P9 Deductions
+TR-11920984;ERREUR factuelle;AE deducted at 1.00 % instead of 1.31 %: 11.64 $ vs 15.25 $ expected, week 51;P9 Deductions
+TR-11921008;ERREUR factuelle;Holiday pay 30.08 $ vs 33.08 $ expected (1/20 of prior 4 weeks), week 52;P8 Holiday
+TR-11920955;ERREUR factuelle;AE deducted at 1.00 % instead of 1.31 %: 9.64 $ vs 12.63 $ expected, week 49;P9 Deductions
+TR-11920529;ERREUR factuelle;Holiday pay 19.64 $ vs 17.64 $ expected (1/20 of prior 4 weeks), week 16;P8 Holiday
+TR-11920585;ERREUR factuelle;Holiday pay 171.33 $ vs 172.46 $ expected (1/20 of prior 4 weeks), week 21;P8 Holiday
+TR-11920329;Transaction à enquêter;Commission 262.37 $ for 19.17 paid h = 13.69 $/h, 4.7x the week median (2.89 $/h), excess about 207 $. Check against sales;P11 Commission outlier
+TR-11920447;Transaction à enquêter;Commission 62.30 $ for 8.00 paid h = 7.79 $/h, 2.7x the week median (2.88 $/h), excess about 39 $. Check against sales;P11 Commission outlier
+TR-11920482;Transaction à enquêter;Commission 220.68 $ for 24.57 paid h = 8.98 $/h, 3.0x the week median (3.03 $/h), excess about 146 $. Check against sales;P11 Commission outlier
+TR-11920514;Transaction à enquêter;Commission 60.05 $ for 8.00 paid h = 7.51 $/h, 2.7x the week median (2.83 $/h), excess about 37 $. Check against sales;P11 Commission outlier
+TR-11920564;Transaction à enquêter;Commission 128.24 $ for 8.00 paid h = 16.03 $/h, 4.8x the week median (3.32 $/h), excess about 102 $. Check against sales;P11 Commission outlier
+TR-11920575;Transaction à enquêter;Commission 140.05 $ for 4.00 paid h = 35.01 $/h, 10.5x the week median (3.34 $/h), excess about 127 $. Check against sales;P11 Commission outlier
+TR-11920688;Transaction à enquêter;Manager on leave (0 h worked, week 29): full weekly salary paid as regular pay and no vacation pay from the bank, assistant manager's leave was paid from the vacation bank (TR-11920662, TR-11920676). Confirm treatment;P6 Vacation
+TR-11920692;Transaction à enquêter;Commission 114.67 $ for 8.00 paid h = 14.33 $/h, 4.8x the week median (2.96 $/h), excess about 91 $. Check against sales;P11 Commission outlier
+TR-11920722;Transaction à enquêter;Commission 284.08 $ for 27.12 paid h = 10.48 $/h, 3.1x the week median (3.34 $/h), excess about 194 $. Check against sales;P11 Commission outlier
+TR-11920755;Transaction à enquêter;Commission of 13.24 $ in week 34 with no time-clock shift, sale may be attributed to an absent advisor;P2 Commissions
+TR-11920800;Transaction à enquêter;Commission of 56.25 $ in week 37 with no time-clock shift, sale may be attributed to an absent advisor;P2 Commissions
+TR-11920896;Transaction à enquêter;Commission 319.79 $ for 25.32 paid h = 12.63 $/h, 3.8x the week median (3.35 $/h), excess about 235 $. Check against sales;P11 Commission outlier
+TR-11920928;Transaction à enquêter;Commission of 12.23 $ in week 47 with no time-clock shift, sale may be attributed to an absent advisor;P2 Commissions
+TR-11920999;Transaction à enquêter;Commission 474.07 $ for 36.58 paid h = 12.96 $/h, 3.6x the week median (3.55 $/h), excess about 344 $. Check against sales;P11 Commission outlier
